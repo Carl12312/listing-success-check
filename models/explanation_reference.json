@@ -1,0 +1,33 @@
+{
+  "trends": {
+    "price": {
+      "column": "price",
+      "rho": -0.167
+    },
+    "photos": {
+      "column": "product_photos_qty",
+      "rho": 0.212
+    },
+    "description": {
+      "column": "product_description_lenght",
+      "rho": 0.358
+    },
+    "title": {
+      "column": "product_name_lenght",
+      "rho": -0.273
+    },
+    "weight": {
+      "column": "product_weight_g",
+      "rho": 0.138
+    }
+  },
+  "importance": {
+    "package": 24.8,
+    "category": 16.7,
+    "description": 15.3,
+    "price": 14.0,
+    "title": 11.2,
+    "weight": 11.2,
+    "photos": 6.9
+  }
+}
